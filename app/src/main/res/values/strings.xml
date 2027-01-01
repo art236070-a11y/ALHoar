@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Water Fill Master</string>
+    <string name="title_water">WATER</string>
+    <string name="title_fill_master">FILL MASTER</string>
+    <string name="subtitle_tagline">Hold to pour. Release on green.</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_play_again">PLAY AGAIN</string>
+    <string name="action_menu">Menu</string>
+    <string name="action_resume">RESUME</string>
+    <string name="label_best">BEST</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_new_best">NEW BEST!</string>
+    <string name="label_bottles">BOTTLES</string>
+    <string name="label_max_combo">MAX COMBO</string>
+    <string name="label_level_format">LVL %1$d</string>
+    <string name="label_combo_format">%1$dx</string>
+    <string name="label_game_over">GAME OVER</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="hint_hold_to_pour">HOLD ANYWHERE TO POUR</string>
+    <string name="hint_release_in_green">RELEASE IN GREEN ZONE</string>
+    <string name="feedback_perfect">PERFECT!</string>
+    <string name="feedback_good">GOOD!</string>
+    <string name="feedback_great">GREAT!</string>
+    <string name="feedback_too_low">TOO LOW!</string>
+    <string name="feedback_too_high">TOO HIGH!</string>
+    <string name="feedback_overflow">OVERFLOW!</string>
+    <string name="cd_sound_on">Sound on. Tap to mute.</string>
+    <string name="cd_sound_off">Sound muted. Tap to unmute.</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_lives_format">%1$d lives remaining</string>
+    <string name="cd_game_canvas">Water bottle filling area. Press and hold to pour water.</string>
+</resources>

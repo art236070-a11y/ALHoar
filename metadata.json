@@ -1,0 +1,6 @@
+{
+  "name": "Water Fill Master",
+  "description": "A fast, minimalist offline tap-and-hold arcade game where you fill glass bottles to the target band with smooth water physics and sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
